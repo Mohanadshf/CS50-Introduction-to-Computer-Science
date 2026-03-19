@@ -1,0 +1,18 @@
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+header.jumbotron {
+    background-color: #f8f9fa;
+    padding: 2rem;
+}
+
+nav.navbar {
+    margin-bottom: 1rem;
+}
+
+footer {
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+}

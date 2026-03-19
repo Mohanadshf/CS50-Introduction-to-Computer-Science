@@ -1,0 +1,23 @@
+sort1 uses: Bubble Sort
+
+How do you know?:
+time to sort random 10000 = 0.263s
+time to sort reversed 10000 = 0.275s
+time to sort sorted 10000 = 0.070s
+time difference between sorted and reversed is big
+
+sort2 uses: Merge Sort
+
+How do you know?:
+time to sort random 10000 = 0.118s
+time to sort reversed 10000 = 0.080s
+time to sort sorted 10000 = 0.062s
+The time to sort is small so it should be merge sort
+
+sort3 uses:Selection Sort
+
+How do you know?:
+time to sort random 10000 = 0.172s
+time to sort reversed 10000 = 0.156s
+time to sort sorted 10000 = 0.149s
+ minimal difference in time to run both sorted and reversed data

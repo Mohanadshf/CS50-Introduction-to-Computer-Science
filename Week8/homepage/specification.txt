@@ -1,0 +1,21 @@
+HTML Tags:
+1. <nav>
+2. <header>
+3. <footer>
+4. <main>
+5. <section>
+6. <form>
+7. <button>
+8. <label>
+9. <input>
+10. <h1> to <h6>
+
+CSS Selectors:
+1. Tag: body
+2. Class: .jumbotron
+3. ID: #name
+4. Combined: nav.navbar
+5. Element: footer
+
+Bootstrap: Used Navbar, Jumbotron, and Buttons for styling and layout.
+JavaScript: Added interactivity via alert on button click.
