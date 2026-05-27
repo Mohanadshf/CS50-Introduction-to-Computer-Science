@@ -87,9 +87,3 @@ The Problem Set: Birthdays
 
 Functionality: I built a web application that allows users to record friends' birthdays into a permanent database.
 
-🏆 Final Project
-Name:
-
-Description: 
-
-Key Achievement: 
